@@ -1,0 +1,45 @@
+:root{--bg:#070B14;--bg2:#0E1728;--blue:#3987FF;--cyan:#52D5F5;--muted:#A9B6CC;--line:#ffffff1f;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{background:radial-gradient(circle at 80% 0,#3987ff33,transparent 50%),var(--bg);color:#fff;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}
+#bg{position:fixed;inset:0;width:100%;height:100%;opacity:.16;z-index:-1}
+a{color:var(--cyan)}header,main,footer{max-width:1160px;margin:auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{color:#fff;text-decoration:none;font-size:1.25rem}.logo b{color:var(--cyan)}.link{text-decoration:none;padding:10px 0}
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+h1{font-size:clamp(2.3rem,10vw,4.6rem);line-height:1.05;letter-spacing:-.03em;margin:16px 0}
+h2{font-size:1.4rem;line-height:1.3}.intro p{color:var(--muted);max-width:52ch}
+ul{list-style:none;margin:24px 0}li{padding:10px 0 10px 18px;border-left:2px solid var(--blue);margin-bottom:8px}
+.glass{background:#0e1728e0;border:1px solid var(--line);border-radius:20px;padding:20px;backdrop-filter:blur(14px);align-self:start}
+form{display:flex;flex-direction:column;gap:8px}form>label{font-size:.9rem;margin-top:6px}
+input:not([type=radio],[type=checkbox]){width:100%;min-height:52px;background:var(--bg);color:#fff;border:1px solid var(--line);border-radius:10px;padding:0 14px;font:inherit}
+input:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible+span{outline:2px solid var(--cyan);outline-offset:2px}
+[aria-invalid=true]:not([type=radio],[type=checkbox]){border-color:#ff7d7d!important}
+fieldset{border:0;display:grid;gap:8px;margin-top:10px;min-width:0}.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+legend{font-size:.9rem;margin-bottom:6px}
+fieldset label{position:relative;cursor:pointer}fieldset input{position:absolute;opacity:0}
+fieldset span{display:flex;align-items:center;justify-content:center;min-height:52px;border:1px solid var(--line);border-radius:10px;font-size:.9rem;transition:.2s}
+fieldset label:hover span{border-color:var(--blue)}
+fieldset input:checked+span{background:#3987ff40;border-color:var(--cyan);font-weight:700}
+.consent{color:var(--muted);font-size:.85rem;margin:8px 0}
+.trap{position:absolute;left:-9999px;width:1px!important}
+#msg{color:#ff9d9d;font-size:.9rem}#msg:empty{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border:0;border-radius:12px;background:linear-gradient(90deg,var(--blue),var(--cyan));color:#04101f;font:800 1rem system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn:disabled{cursor:wait;opacity:.7}
+.busy:before{content:"";width:18px;height:18px;border:3px solid #04101f;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#success{text-align:center;padding:64px 8px}#success:before{content:"✓";display:block;font-size:3rem;color:var(--cyan)}
+footer{color:var(--muted);font-size:.85rem;padding-bottom:110px}details{margin-bottom:14px}summary{cursor:pointer}
+.sticky{position:fixed;left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:5}.sticky.off{display:none}
+@media(min-width:900px){main{grid-template-columns:1.1fr minmax(0,460px);gap:64px;padding-top:40px}.intro{position:sticky;top:40px;align-self:start}.glass{padding:32px}.sticky{display:none}footer{padding-bottom:30px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:2s!important;transition:none!important;scroll-behavior:auto!important}}
+/* Form first */
+header{padding-block:10px}main{padding-top:4px;gap:16px}
+.glass{padding:16px}form{gap:5px}form>label{margin-top:2px}
+input:not([type=radio],[type=checkbox]){min-height:46px}
+fieldset{margin-top:4px;gap:6px}legend{margin-bottom:2px}
+fieldset:not(.three){grid-template-columns:repeat(3,minmax(0,1fr))}
+fieldset span{min-height:46px;padding:4px;text-align:center;font-size:.78rem;line-height:1.3}
+.consent{margin:4px 0;line-height:1.4}.btn{min-height:50px}
+@media(max-width:899px){
+.intro{display:contents}.intro h1{order:0;font-size:1.6rem;margin:0}.intro h1 br{display:none}
+#lead{order:1}.intro p,.intro ul{order:2;margin:0}.intro .btn{display:none}}

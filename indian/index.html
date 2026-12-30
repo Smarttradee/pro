@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Nifty 50 &amp; Bank Nifty Advisory | Trading Trends</title>
+    <meta name="description" content="Request Nifty 50 and Bank Nifty market analysis and advisory information.">
+    <meta name="theme-color" content="#070B14">
+    <meta property="og:title" content="Trade Smarter. Stay Ahead. | Trading Trends">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <header><a href="#top" class="logo">Trading <b>Trends</b></a><a href="#lead" class="link">Get started</a></header>
+    <main id="top">
+        <section class="intro">
+            <h1>NIFTY 50 &amp;<br>BANK NIFTY</h1>
+            <p>Get Nifty 50 and Bank Nifty market analysis and insights for every experience level.</p>
+            <ul>
+                <li>Nifty 50 Analysis</li>
+                <li>Bank Nifty Analysis</li>
+                <li>Market Updates</li>
+            </ul>
+            <a href="#lead" class="btn">GET STARTED</a>
+        </section>
+        <section id="lead" class="glass">
+            <form id="form" novalidate>
+                <h2>Fill the form . . .</h2>
+                <h2>Nifty-fifty Banknifty Fin-nifty Sensex</h2>
+                <label for="name">Full Name</label><input id="name" name="name" autocomplete="name"
+                    autocapitalize="words" maxlength="80" required>
+                <label for="phone">Mobile Number</label><input id="phone" name="phone" type="tel" inputmode="tel"
+                    autocomplete="tel" placeholder="98765 43210" maxlength="20" required>
+                <label for="email">Email Address (optional)</label><input id="email" name="email" type="email"
+                    inputmode="email" autocomplete="email" maxlength="120">
+                <fieldset class="three">
+                    <legend>Trading Experience *</legend>
+                    <label><input type="radio" name="experience" value="Beginner" required><span>Beginner</span></label>
+                    <label><input type="radio" name="experience" value="Advanced"><span>Advanced</span></label>
+                    <label><input type="radio" name="experience" value="Experienced"><span>Experienced</span></label>
+                </fieldset>
+                <fieldset>
+                    <legend>Investment Range *</legend>
+                    <label><input type="radio" name="investment" value="Up to ₹1 Lakh" required><span>Up to ₹1
+                            Lakh</span></label>
+                    <label><input type="radio" name="investment" value="₹1 – ₹5 Lakh"><span>₹1 – ₹5 Lakh</span></label>
+                    <label><input type="radio" name="investment" value="Above ₹5 Lakh"><span>Above ₹5
+                            Lakh</span></label>
+                </fieldset>
+                <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <p class="consent">By submitting, you agree to be contacted by phone, WhatsApp or email. <a
+                        href="#privacy">Privacy notice</a></p>
+                <p id="msg" role="alert"></p>
+                <button class="btn" id="send">SUMBIT</button>
+            </form>
+            <div id="success" tabindex="-1" hidden>
+                <h2>Request received</h2>
+                <p>Your details have been saved. Our team will contact you.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <details id="privacy">
+            <summary>Privacy notice</summary>
+            <p>We collect your name, mobile number, email, experience, investment range, referral source and page
+                address to respond to your request. They are stored in Google Sheets. To access or delete your data,
+                contact us on WhatsApp at <a href="https://wa.me/918719876381">+91 8719876381</a>.</p>
+        </details>
+        <p>Investments in the securities market are subject to market risks. Read all related documents carefully before
+            investing. No returns are assured or guaranteed.</p>
+    </footer>
+    <a href="#lead" class="btn sticky" id="sticky">GET STARTED</a>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
