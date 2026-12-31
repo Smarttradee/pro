@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Algo Trading | Trade Smarter. Stay Ahead.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="css.css">
+
+</head>
+
+<body>
+  <canvas id="chart" aria-hidden="true"></canvas>
+  <main>
+    <!-- Form comes first in the HTML, so it is first on mobile -->
+    <section class="card">
+      <h2>Get your free Algo Trading consultation</h2>
+      <form id="lead" novalidate>
+        <div class="field"><label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required>
+          <span class="msg">Enter your full name.</span>
+        </div>
+        <div class="field"><label for="mobile">Mobile number</label>
+          <input id="mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national"
+            placeholder="10-digit number" required>
+          <span class="msg">Enter exactly 10 digits.</span>
+        </div>
+        <div class="field"><label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required>
+          <span class="msg">Enter a valid email, like name@example.com.</span>
+        </div>
+        <div class="field"><label for="job">Job title</label>
+          <select id="job" name="job" required>
+            <option value="">Select one</option>
+            <option>Working Professional</option>
+            <option>Business Owner</option>
+            <option>Full-Time Trader</option>
+            <option>Student</option>
+            <option>Retired / Other</option>
+          </select><span class="msg">Choose your job title.</span>
+        </div>
+        <fieldset class="field">
+          <legend>Have you ever used Algo Trading before?</legend>
+          <div class="pills">
+            <label><input type="radio" name="used" value="Yes"><span>Yes</span></label>
+            <label><input type="radio" name="used" value="No"><span>No</span></label>
+          </div><span class="msg">Choose Yes or No.</span>
+        </fieldset>
+        <fieldset class="field">
+          <legend>Trading experience</legend>
+          <div class="pills">
+            <label><input type="radio" name="experience" value="Beginner"><span>Beginner</span></label>
+            <label><input type="radio" name="experience" value="Intermediate"><span>Intermediate</span></label>
+            <label><input type="radio" name="experience" value="Experienced"><span>Experienced</span></label>
+          </div><span class="msg">Choose your experience level.</span>
+        </fieldset>
+        <fieldset class="field">
+          <legend>Regular monthly spend / investment range</legend>
+          <div class="pills">
+            <label><input type="radio" name="spend" value="₹10,000 – ₹50,000"><span>₹10,000 – ₹50,000</span></label>
+            <label><input type="radio" name="spend" value="₹50,000 – ₹2,00,000"><span>₹50,000 – ₹2,00,000</span></label>
+            <label><input type="radio" name="spend" value="₹2,00,000+"><span>₹2,00,000+</span></label>
+          </div><span class="msg">Choose a range.</span>
+        </fieldset>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn" type="submit"><span class="spin"></span><span id="btnText">Request a
+            callback</span></button>
+        <p id="status" role="alert"></p>
+        <p class="small">By submitting, you agree to be contacted by phone, email or WhatsApp. Trading in securities
+          carries risk of loss. No returns are guaranteed.</p>
+      </form>
+    </section>
+
+    <section class="hero">
+      <h1>TRADE SMARTER. STAY AHEAD.</h1>
+      <p>Turn your trading rules into automated strategies, and learn how to control risk before you put money on the
+        line.</p>
+      <div class="feat">
+        <h3>Rule-based execution</h3>
+        <p>Orders follow the conditions you set, not the mood of the moment.</p>
+      </div>
+      <div class="feat">
+        <h3>Backtest first</h3>
+        <p>Check a strategy on historical data. Past results do not predict future returns.</p>
+      </div>
+      <div class="feat">
+        <h3>Built-in risk limits</h3>
+        <p>Plan stop-losses and position sizes before the market opens.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="overlay" id="overlay">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="okTitle">
+      <button class="close" id="close" aria-label="Close">&times;</button>
+      <div class="tick"><i></i><svg viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="45" transform="rotate(-90 50 50)" />
+          <path d="M30 52l14 14 27-30" />
+        </svg></div>
+      <h2 id="okTitle">Your Query is Submitted!</h2>
+      <p id="okText">Our subject experts will connect with you shortly.</p>
+      <!-- Replace # with your WhatsApp or Telegram invite link -->
+      <a class="btn pulse" href="https://smarttradee.github.io/Daytrader/">Join Community</a>
+    </div>
+  </div>
+
+  
+</body>
+<script src="js.js"></script>
+</html>
